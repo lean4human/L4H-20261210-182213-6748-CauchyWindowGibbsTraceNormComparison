@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-182213-6748-CauchyWindowGibbsTraceNormComparison",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every $A>0$ and every real $\\alpha\\ge2$, set\n$$\nD=\\frac{A}{\\alpha},\\qquad\nT=\\operatorname{Tr}(X_A^\\alpha),\\qquad\nQ=\\frac{D}{2\\pi}=\\operatorname{Tr}(X_D).\n$$\nShow that $0<T\\le Q$. Put $\\rho=X_A^\\alpha/T$, $\\sigma=U_DP_DU_D^*=X_D/Q$ and $\\delta=1-T/Q$. Prove the trace-norm comparison with the exact state at width $D$\n$$\n\\|\\rho-\\sigma\\|_1\\le 2\\sqrt{\\delta}.\n$$\nDeduce the uniform estimate for every bounded complex-linear operator $B$ on the same Hilbert space\n$$\n\\big|\\operatorname{Tr}(B\\rho)-\\operatorname{Tr}(B\\sigma)\\big|\n\\le 2\\sqrt{\\delta}\\,\\|B\\|_{\\mathrm{op}}.\n$$",
+          "title": "Finite-parameter trace-norm comparison of Cauchy-window Gibbs states",
+          "value": "The scalar power-trace deficit controls the trace distance to the exact smaller-width state and the difference of all bounded observations on the shared window."
+        },
+        "zh": {
+          "statement": "对任意 $A>0$ 和实数 $\\alpha\\ge2$，置\n$$\nD=\\frac{A}{\\alpha},\\qquad\nT=\\operatorname{Tr}(X_A^\\alpha),\\qquad\nQ=\\frac{D}{2\\pi}=\\operatorname{Tr}(X_D).\n$$\n证明 $0<T\\le Q$。令 $\\rho=X_A^\\alpha/T$、$\\sigma=U_DP_DU_D^*=X_D/Q$ 和 $\\delta=1-T/Q$，证明与窗宽 $D$ 的精确态之间的迹范数界\n$$\n\\|\\rho-\\sigma\\|_1\\le 2\\sqrt{\\delta}.\n$$\n推出同一 Hilbert 空间上任意有界复线性算子 $B$ 的一致观测界\n$$\n\\big|\\operatorname{Tr}(B\\rho)-\\operatorname{Tr}(B\\sigma)\\big|\n\\le 2\\sqrt{\\delta}\\,\\|B\\|_{\\mathrm{op}}.\n$$",
+          "title": "Cauchy 窗 Gibbs 态的有限参数迹范数比较",
+          "value": "标量幂迹亏损控制 Gibbs 态到精确较小窗态的迹范数距离，并一致控制共同窗上的有界观测差。"
+        }
+      },
+      "source": {
+        "authors": [
+          "loning"
+        ],
+        "locator": "GitHub issue #9576, frozen body lines 3, 5 and 7.",
+        "path": "README.md",
+        "prior_credit": "loning states the comparison, describes the Hilbert–Schmidt and scalar Jensen proof route, and marks it proved. The written derivation uses the frozen Appendix H Fourier representation. For M with symbol a_A and the Fourier isometry V, compare W = V X_A^(α/2) and Z = M^(α/2)V. Jensen gives Re⟨W,Z⟩ ≥ T, so 0 < T ≤ Q. After normalizing the factors to R and Y, their real overlap c is at least √(T/Q). Schatten Hölder applied to the symmetrized factorization of R*R − Y*Y bounds its trace norm by 2√(1−c²). Trace duality gives the bound for arbitrary B. The fixed Lean evidence supplies operator and Fourier inputs.",
+        "revision": "953ffc156433f4d5a926d24db39393c74919960e",
+        "sha256": "4f528894396a920d08672bf7a3df16ed34c56da1aa3df9ead4f887cc9d0be6fd"
+      },
+      "state": "preparing",
+      "target_digest": "c44d0c572d51a34b379e2503df9e5ae234373d1e6e8616cd5ec4428ac3d999f8"
+    }
+  }
 }
